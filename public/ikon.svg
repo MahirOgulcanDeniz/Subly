@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="6" y="10" width="52" height="48" rx="8" fill="#0f766e"/>
+  <rect x="6" y="10" width="52" height="14" rx="8" fill="#115e59"/>
+  <rect x="17" y="4" width="6" height="14" rx="3" fill="#99f6e4"/>
+  <rect x="41" y="4" width="6" height="14" rx="3" fill="#99f6e4"/>
+  <text x="32" y="51" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">₺</text>
+</svg>
