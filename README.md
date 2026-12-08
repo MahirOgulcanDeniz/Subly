@@ -2,6 +2,11 @@
 
 React, TypeScript ve Tailwind CSS ile yaptığım küçük bir abonelik takip uygulaması. Netflix, Spotify gibi aboneliklerin ücretini ve ödeme tarihini kaydediyorum. Veriler tarayıcıda localStorage'da duruyor, backend yok.
 
+Canlı link: https://subly-m.netlify.app/
+
+## Ekran görüntüsü
+![Subly ekran görüntüsü](docs/ekran-goruntusu.jpg)
+
 ## Neler yapabiliyor
 - Abonelik ekleme (form)
 - Aboneliklerin tabloda listelenmesi
